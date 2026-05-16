@@ -1,0 +1,14 @@
+Classification Model Performance
+Accuracy: 0.8591
+F1 Score: 0.8595
+
+Detailed Report:
+              precision    recall  f1-score   support
+
+           0       0.82      0.86      0.84        76
+           1       0.91      0.86      0.89        73
+           2       0.85      0.86      0.85        71
+
+    accuracy                           0.86       220
+   macro avg       0.86      0.86      0.86       220
+weighted avg       0.86      0.86      0.86       220

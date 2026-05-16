@@ -1,0 +1,3 @@
+Model saved: E:\VIT SEMESTERS\4. SEMESTERS FILES\SEMESTER 5\3. CSE3121 - INFORMATION VISUALIZATION\PROJECT\StressVisualizationProject\models\best_model.pkl
+Feature count: 20
+Accuracy / R2: 0.8591
